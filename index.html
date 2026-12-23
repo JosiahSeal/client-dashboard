@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0A0F12">
+<title>Your weekly report</title>
+<link rel="icon" href="img/mark.png">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<div class="flag" id="flag" hidden></div>
+<header><img src="img/mark.png" alt=""><div><b>J.V.</b><i>AUTOMATIONS</i></div></header>
+<div id="top"><p class="s" style="padding:20px">Opening your report…</p></div>
+<div id="rest" hidden>
+<div id="numbers"></div>
+
+<section id="send">
+  <h2>Send your latest job</h2>
+  <p class="s">Takes a minute. We write it up and put it on Google and your website.</p>
+  <form id="job">
+    <label class="pick"><span id="picked">Add photos, up to 10</span><input type="file" id="files" accept="image/*" multiple></label>
+    <div class="thumbs" id="thumbs"></div>
+    <label>What was the job?<input name="job" maxlength="60" autocomplete="off" placeholder="Deck repair" required></label>
+    <label>Which town?<input name="town" maxlength="40" autocomplete="off" required></label>
+    <label class="ok"><input type="checkbox" name="ok"><span>I took these photos or have the okay to share them, and you may put them on Google and my website.</span></label>
+    <button class="btn">Send job photos</button>
+  </form>
+  <p class="say" id="job-say" role="status"></p>
+  <p class="wait" id="job-wait"></p>
+</section>
+
+<div id="did"></div>
+
+<section id="won">
+  <h2>Jobs you won from this</h2>
+  <div id="won-sum"></div>
+  <button class="btn o" id="won-open">I won a job</button>
+  <form id="won-form" hidden>
+    <label>How much was the job?<input name="amount" inputmode="decimal" autocomplete="off" placeholder="$2,500" required></label>
+    <button class="btn">Add it</button>
+  </form>
+  <p class="say" id="won-say" role="status"></p>
+</section>
+
+<section id="next">
+  <h2 id="next-h">Coming next week</h2>
+  <p id="next-t" style="margin-top:6px"></p>
+  <p class="wait" id="ask-wait"></p>
+  <button class="btn o" id="ask-open">Ask for a change</button>
+  <form id="ask-form" hidden>
+    <label>What should we change?<textarea name="text" maxlength="500" required></textarea></label>
+    <button class="btn">Send it</button>
+  </form>
+  <p class="say" id="ask-say" role="status"></p>
+</section>
+<footer id="foot"></footer>
+</div>
+</main>
+<script type="module" src="owner.js"></script>
+</body>
+</html>

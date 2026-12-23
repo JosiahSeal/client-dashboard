@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0A0F12">
+<title>All clients</title>
+<link rel="icon" href="img/mark.png">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.c{padding:26px 20px 22px;border-bottom:1px solid var(--l)}
+.c h2{font-size:25px;margin:0 0 6px}.c p{font-size:15px;color:var(--m)}.c p+p{margin-top:3px}
+.need{border-left:4px solid #E7C45A;padding:2px 0 2px 14px;margin:14px 0}.need b{display:block;font-size:16.5px;line-height:1.35}.need p{margin-top:4px}
+.acts{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:8px}.acts .btn{width:auto;margin:6px 0 2px;padding:12px 18px;font-size:15px}
+.say:not(:empty){padding:0 20px}
+.top h1{font-size:44px;line-height:1.02;font-weight:800;letter-spacing:-.03em}.top{padding:14px 20px 24px;border-bottom:1px solid var(--l)}
+select{appearance:none}
+</style>
+</head>
+<body>
+<main>
+<header><img src="img/mark.png" alt=""><div><b>J.V.</b><i>AUTOMATIONS</i></div></header>
+<form id="in" hidden style="margin:20px">
+  <label>Email<input name="email" type="email" autocomplete="username" required></label>
+  <label>Password<input name="pass" type="password" autocomplete="current-password" required></label>
+  <button class="btn">Sign in</button>
+</form>
+<div class="top" id="top"></div>
+<p class="say" id="say" role="status"></p>
+<div id="all"></div>
+<section>
+  <button class="btn o" id="add-open">Add a client</button>
+  <form id="add" hidden>
+    <label>Business name on their page<input name="name" maxlength="80" required></label>
+    <label>Name on Google, exactly<input name="google_name" required></label>
+    <label>Google ID<input name="google_id" pattern="0x[0-9a-f]+:0x[0-9a-f]+" placeholder="0x…:0x…" required autocapitalize="none"></label>
+    <label>Town and state<input name="town" placeholder="Lubbock TX" required></label>
+    <label>Three searches, with commas<input name="terms" placeholder="deck builder, remodeling, handyman" required></label>
+    <label>Review link<input name="review_link" type="url" placeholder="https://g.page/r/…"></label>
+    <label>Paid through<input name="paid_through" type="date"></label>
+    <label class="ok"><input type="checkbox" name="directions"><span>Google shows directions for them (they have an address on Google)</span></label>
+    <label class="ok"><input type="checkbox" name="has_site"><span>Their website is live and counts quote requests</span></label>
+    <button class="btn">Save</button>
+    <button class="link" type="button" id="add-shut">Close</button>
+  </form>
+</section>
+<footer>A client's first two weekly updates wait for your OK. After that they go up on their own, unless a number is held.</footer>
+</main>
+<script type="module" src="list.js"></script>
+</body>
+</html>
